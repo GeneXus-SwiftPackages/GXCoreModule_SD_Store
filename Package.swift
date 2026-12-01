@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_StoreWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_StoreWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Store",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Store-5.0.0.xcframework.zip",
-			checksum: "8a9ff0a2df97e056a3331397d8f9c5c7a9f7aa72f1fcd1cd32bd3b56b67f15c3"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Store-5.0.4.xcframework.zip",
+			checksum: "9555c3b0e64bcd79e29aa6c33fcb46eef7befdf0a164588814ff6bb51d0b4776"
 		)
 	]
 )
